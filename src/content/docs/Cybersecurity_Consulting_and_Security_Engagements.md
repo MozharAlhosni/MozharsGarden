@@ -9,11 +9,9 @@ Whether you need strategic guidance, a security assessment, infrastructure harde
 
 If you need help with any of the areas below, feel free to reach out at **[mozharalhosni@gmail.com](mailto:mozharalhosni@gmail.com)**.
 
-## Forensic Investigations
+## Offensive and Defensive AI Enablement
 
-- **Windows Forensic Investigations**
-- **Linux Forensic Investigations**
-- **Android Forensic Investigations**
+- **Enable AI for Offensive and Defensive Security Operations, including Penetration Testing and SOC**
 
 ## Governance, Risk & Compliance
 
@@ -49,8 +47,6 @@ Offensive security engagements:
 - **Microsoft 365 and Entra ID Security Assessments**
 - **Targeted Offensive Security Operations**
 - **Security Control Validation**
-- **Penetration Testing Report Reviews**
-- **Remediation Validation**
 
 ## Secure Development & Engineering
 

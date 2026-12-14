@@ -63,6 +63,10 @@ export default defineConfig({
 					collapsed: true
 				},
 				{
+					label: 'my-cv',
+					slug: 'my-cv'
+				},
+				{
 					label: 'Cybersecurity Consulting and Security Engagements',
 					slug: 'cybersecurity-consulting-and-security-engagements',
 				},

@@ -2,6 +2,7 @@
 title: Links
 ---
 
+- [https://github.com/checkmarx/kics](https://github.com/checkmarx/kics)
 - [https://github.com/Infisical/infisical](https://github.com/Infisical/infisical)
 - [https://github.com/trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog)
 - [https://firecracker-microvm.github.io/](https://firecracker-microvm.github.io/)
@@ -29,3 +30,4 @@ title: Links
 - [https://learn.microsoft.com/en-us/compliance/assurance/assurance-microsoft-security-development-lifecycle](https://learn.microsoft.com/en-us/compliance/assurance/assurance-microsoft-security-development-lifecycle)
 - [https://www.microsoft.com/en-us/securityengineering/sdl/practices](https://www.microsoft.com/en-us/securityengineering/sdl/practices)
 - [https://www.rundeck.com/](https://www.rundeck.com/)
+- [https://owasp.org/projects/top-10-cicd-security-risks](https://owasp.org/projects/top-10-cicd-security-risks)

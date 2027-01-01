@@ -32,3 +32,4 @@ title: Links
 - [https://alpinelinux.org/about/](https://alpinelinux.org/about/)
 - [https://ksplice.oracle.com/](https://ksplice.oracle.com/)
 - [https://git.musl-libc.org/cgit](https://git.musl-libc.org/cgit)
+- [https://cockpit-project.org/](https://cockpit-project.org/)

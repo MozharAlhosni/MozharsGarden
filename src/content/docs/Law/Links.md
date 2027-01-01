@@ -25,3 +25,4 @@ title: Links
 - [https://en.wikipedia.org/wiki/Quorum](https://en.wikipedia.org/wiki/Quorum)
 - [https://en.wikipedia.org/wiki/Sic](https://en.wikipedia.org/wiki/Sic)
 - [https://www.acquisition.gov/far/8.405-3](https://www.acquisition.gov/far/8.405-3)
+- [https://www.lawinsider.com/](https://www.lawinsider.com/)

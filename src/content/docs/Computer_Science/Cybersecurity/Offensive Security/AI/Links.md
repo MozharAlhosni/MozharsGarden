@@ -2,6 +2,8 @@
 title: Links
 ---
 
+- [https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape](https://github.com/Yeti-791/Awesome-Offensive-AI-Agentic-Landscape)
+- [https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index](https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index)
 - [https://godaccess.substack.com/](https://godaccess.substack.com/)
 - [https://semgrep.dev/blog/2026/comparing-open-source-ai-code-security-harnesses/](https://semgrep.dev/blog/2026/comparing-open-source-ai-code-security-harnesses/)
 - [https://projectzero.google/2024/06/project-naptime.html](https://projectzero.google/2024/06/project-naptime.html)

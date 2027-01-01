@@ -40,7 +40,6 @@ Later on I will need to clean it up and categorize things.
 - [HTB-Fluffy-CSDN Blog](https://blog.csdn.net/qq_45203884/article/details/148268367)
 - [Exchange Online PowerShell | Microsoft Learn](https://learn.microsoft.com/en-us/powershell/exchange/exchange-online-powershell?view=exchange-ps)
 - [JMESPath Specification — JMESPath](https://jmespath.org/specification.html#)
-
 - [NixOS/nixpkgs: Nix Packages collection &amp; NixOS](https://github.com/NixOS/nixpkgs)
 - [Qevlar AI | Autonomous SOC Investigation](https://www.qevlar.com/)
 - [nixCraft - Linux Tips, Hacks, Tutorials, And Ideas In Blog](https://www.cyberciti.biz/)
@@ -48,14 +47,12 @@ Later on I will need to clean it up and categorize things.
 - [Better Auth](https://www.better-auth.com/)
 - [How to Install MySQL on Ubuntu – Step-by-Step Guide | DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04)
 - [The Linux Kernel documentation — The Linux Kernel documentation](https://www.kernel.org/doc/html/v6.2/index.html)
-
 - [s3fs-fuse/s3fs-fuse: FUSE-based file system backed by Amazon S3](https://github.com/s3fs-fuse/s3fs-fuse?tab=readme-ov-file)
 - [C# and .NET Book | Covers C# 6, C# 7, .NET Framework and .NET Core | C# .NET Interview Book](https://www.dotnetcurry.com/csharpbook/)
 - [WinWorld: Library](https://winworldpc.com/library/operating-systems)
 - [Open source Business Intelligence and Embedded Analytics](https://www.metabase.com/)
 - [unixdigest.com](https://unixdigest.com/)
 - [System D - Wikipedia](https://en.wikipedia.org/wiki/System_D)
-- [Digging passwords in Linux swap - [ Sevagas]](https://blog.sevagas.com/?Digging-passwords-in-Linux-swap)
 - [Response Policy Zones (RPZ) - ISC](https://www.isc.org/rpz/)
 - [https://zaferbalkan.com/](https://zaferbalkan.com/)
 - [Kamal — Deploy web apps anywhere](https://kamal-deploy.org/)
@@ -126,7 +123,6 @@ Later on I will need to clean it up and categorize things.
 - [Threat Modeling Guide for Software Teams](https://martinfowler.com/articles/agile-threat-modelling.html)
 - [The Good Docs Project / Templates · GitLab](https://gitlab.com/tgdp/templates)
 - [8417b9fe-8066-47f5-8282-bb1d6ddbfbf5_rfmsoc-EN.pdf](https://cdn.nca.gov.sa/api/files/public/upload/8417b9fe-8066-47f5-8282-bb1d6ddbfbf5_rfmsoc-EN.pdf)
-
 - [munin-monitoring/munin: Main repository for munin master / node / plugins](https://github.com/munin-monitoring/munin)
 - [Java Obfuscator and Android App Optimizer | ProGuard](https://www.guardsquare.com/proguard)
 - [Consolidated External Cybersecurity &amp; Digital Risk Protection Platform | CTM360](https://www.ctm360.com/)
@@ -290,7 +286,6 @@ Later on I will need to clean it up and categorize things.
 - [Manual:HTB - MikroTik Wiki](https://wiki.mikrotik.com/Manual:HTB)
 - [Home - adamr88/hacking](https://adamr88.github.io/hacking/)
 - [Keepit | Dedicated Cloud Data Protection for all SaaS apps](https://www.keepit.com/)
-
 - [PRoot - Termux Wiki](https://wiki.termux.com/wiki/PRoot)
 - [logangoins/SharpSuccessor: SharpSuccessor is a .NET Proof of Concept (POC) for fully weaponizing Yuval Gordon’s (@YuG0rd) BadSuccessor attack from Akamai.](https://github.com/logangoins/SharpSuccessor)
 - [Community - DefectDojo](https://defectdojo.com/community)
@@ -327,7 +322,6 @@ Later on I will need to clean it up and categorize things.
 - [Reserved Keywords – Real Python](https://realpython.com/lessons/reserved-keywords/)
 - [Overview · Styleguide Markdown](https://arcticicestudio.github.io/styleguide-markdown/)
 - [Teach Yourself Computer Science](https://teachyourselfcs.com/#distributed-systems)
-
 - [Glitch: The friendly community where everyone builds the web](https://glitch.com/)
 - [https://www.danbp.org/p/en/node/158](https://www.danbp.org/p/en/node/158)
 - [https://www.danbp.org/p/en](https://www.danbp.org/p/en)

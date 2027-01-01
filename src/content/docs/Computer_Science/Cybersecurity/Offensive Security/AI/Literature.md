@@ -2,6 +2,7 @@
 title: Literature
 ---
 
+- [https://jetstream.security/insights/brazilian-court-sanctions-prompt-injection-filing/](https://jetstream.security/insights/brazilian-court-sanctions-prompt-injection-filing/)
 - [https://stolen-thoughts.com/](https://stolen-thoughts.com/)
 - [https://xint.io/blog/compaction-smuggling-reasoning-traces](https://xint.io/blog/compaction-smuggling-reasoning-traces)
 - [https://arxiv.org/abs/2512.09882](https://arxiv.org/abs/2512.09882)

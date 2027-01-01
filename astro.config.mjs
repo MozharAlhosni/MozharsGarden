@@ -59,7 +59,7 @@ export default defineConfig({
 				},
 				{
 					label: 'My CV',
-					slug: 'my_cv'
+					slug: 'my-cv'
 				},
 				{
 					label: 'Cybersecurity Consulting and Security Engagements',

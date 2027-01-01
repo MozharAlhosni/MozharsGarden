@@ -48,11 +48,6 @@ export default defineConfig({
 					collapsed: true
 				},
 				{
-					label: 'Professional Life',
-					autogenerate: { directory: 'Professional_Life' },
-					collapsed: true
-				},
-				{
 					label: 'Psychology',
 					autogenerate: { directory: 'Psychology' },
 					collapsed: true
@@ -63,8 +58,8 @@ export default defineConfig({
 					collapsed: true
 				},
 				{
-					label: 'my-cv',
-					slug: 'my-cv'
+					label: 'My CV',
+					slug: 'my_cv'
 				},
 				{
 					label: 'Cybersecurity Consulting and Security Engagements',
